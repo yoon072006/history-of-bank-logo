@@ -1,0 +1,2472 @@
+
+
+.box {
+	overflow-x: auto;
+}
+
+.yoon {
+	position: absolute;
+	font-size: 14px;
+	bottom: 1vh;
+	width: 100px;
+	left: 1vw;
+	color: Gray;
+}
+
+.dms {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.fhrh {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 47%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.qus {
+	writing-mode: vertical-rl;
+	position: absolute;
+	right: 39%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.pu {
+	position: absolute;
+	left: 1300px;
+	font-size: 80px;
+	top: 290px;
+}
+
+/*경남은행 홈페이지*/
+
+.nnpng1 {
+	position: absolute;
+	width: 240px;
+	top: 31vh;
+	left: 11vw;
+}
+
+.nnpng2 {
+	position: absolute;
+	width: 280px;
+	top: 30vh;
+	left: 40vw;
+}
+
+.nnpng3 {
+	position: absolute;
+	width: 300px;
+	top: 40vh;
+	right: 11vw;
+}
+
+.nn1 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 14vw;
+}
+
+.nn2 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 44vw;
+}
+
+.nn3 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	right: 15vw;
+}
+
+/*경남은행 2016년도 페이지*/
+
+.nnpng3l1 {
+	position: absolute;
+	width: 700px;
+	top: 140px;
+	left: 470px;
+}
+
+.nnpng3l2 {
+	position: absolute;
+	width: 700px;
+	top: 140px;
+	left: 1480px;
+}
+
+.cnfcj16 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	top: 100px;
+	width: 200px;
+	left: 2500px;
+	color: Gray;
+}
+
+.nnrmf16 {
+	position: absolute;
+	left: 990px;
+	top: 610px;
+	width: 200px;
+}
+
+.nnrmf17 {
+	position: absolute;
+	left: 895px;
+	top: 650px;
+	width: 300px;
+}
+
+.nnrmf18 {
+	width: 320px;
+	position: absolute;
+	left: 1720px;
+	font-size: 50px;
+	top: 600px;
+}
+
+.nnrmf19 {
+	position: absolute;
+	left: 1480px;
+	top: 300px;
+	width: 560px;
+	font-size: 20px;
+	line-height: 1.5;
+}
+
+.nnrmf21 {
+	position: absolute;
+	left: 1480px;
+	top: 60px;
+	width: 400px;
+}
+
+.nnrmf20 {
+	position: absolute;
+	left: 1480px;
+	top: 380px;
+	width: 560px;
+	font-size: 20px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+/*경남은행 1987년도 페이지*/
+
+.nnpng2l1 {
+	position: absolute;
+	width: 400px;
+	top: 150px;
+	left: 470px;
+}
+
+.nnpng2l2 {
+	position: absolute;
+	width: 550px;
+	top: 320px;
+	left: 900px;
+}
+
+.cnfcj15 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	top: 100px;
+	width: 200px;
+	left: 2800px;
+	color: Gray;
+}
+
+.nnrmf9 {
+	position: absolute;
+	left: 470px;
+	top: 640px;
+	width: 300px;
+	font-size: 20px;
+}
+
+.nnrmf10 {
+	position: absolute;
+	left: 1020px;
+	top: 230px;
+	width: 340px;
+	font-size: 20px;
+}
+
+.nnrmf11 {
+	position: absolute;
+	left: 1035px;
+	top: 460px;
+	width: 310px;
+	font-size: px;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.nnrmf12 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1500px;
+	height: px;
+	font-size: 25px;
+	top: 6vh;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.nnrmf13 {
+	width: 320px;
+	position: absolute;
+	left: 2218px;
+	font-size: 50px;
+	top: 600px;
+}
+
+.nnrmf14 {
+	position: absolute;
+	left: 2000px;
+	width: 550px;
+	font-size: 18px;
+	top: 280px;
+	line-height: 1.9;
+	text-align: center;
+	word-break: keep-all;
+}
+
+.nnrmf15 {
+	position: absolute;
+	left: 2128px;
+	top: 200px;
+	width: 290px;
+	font-size: 20px;
+	line-height: 1.5;
+	text-align: center;
+}
+
+/*경남은행 1970년도 페이지*/
+
+.nnpng1l1 {
+	position: absolute;
+	width: 400px;
+	top: 200px;
+	left: 470px;
+}
+
+.nnpng1l2 {
+	position: absolute;
+	width: 550px;
+	top: 300px;
+	left: 2000px;
+}
+
+.cnfcj14 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	top: 60px;
+	width: 200px;
+	left: 3000px;
+	color: Gray;
+}
+
+.nnrmf1 {
+	position: absolute;
+	left: 470px;
+	top: 140px;
+	width: 400px;
+	font-size: px;
+}
+
+.nnrmf2 {
+	position: absolute;
+	left: 470px;
+	top: 610px;
+	width: 100px;
+	font-size: px;
+}
+
+.nnrmf3 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 850px;
+	height: 410px;
+	font-size: 20px;
+	top: 200px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.nnrmf4 {
+	position: absolute;
+	left: 1200px;
+	width: 350px;
+	font-size: 18px;
+	text-align: center;
+	line-height: 1.9;
+	top: 330px;
+}
+
+.nnrmf5 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1700px;
+	height: 410px;
+	font-size: 20px;
+	top: 200px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.nnrmf6 {
+	width: 320px;
+	position: absolute;
+	left: 1720px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.nnrmf7 {
+	position: absolute;
+	left: 2020px;
+	top: 230px;
+	width: 400px;
+	font-size: px;
+}
+
+.nnrmf8 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 2700px;
+	height: 410px;
+	font-size: 20px;
+	top: 200px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+/*국민은행 홈페이지*/
+
+.ttpng1 {
+	position: absolute;
+	width: 700px;
+	top: 39vh;
+	left: 8vw;
+}
+
+.ttpng2 {
+	position: absolute;
+	width: 350px;
+	top: 39vh;
+	left: 38vw;
+}
+
+.ttpng3 {
+	position: absolute;
+	width: 220px;
+	top: 39vh;
+	right: 15vw;
+}
+
+.tt1 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 14vw;
+}
+
+.tt2 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 44vw;
+}
+
+.tt3 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	right: 17vw;
+}
+
+/*국민은행 2001년도 페이지*/
+
+.ttpng3l1 {
+	position: absolute;
+	width: 480px;
+	top: 120px;
+	left: 470px;
+}
+
+.ttpng3l3 {
+	position: absolute;
+	width: 250px;
+	top: 28vh;
+	left: 2155px;
+}
+
+.ttpng3l2 {
+	position: absolute;
+	width: 480px;
+	top: 250px;
+	left: 1000px;
+}
+
+.cnfcj13 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 600px;
+	width: 200px;
+	top: 100px;
+	left: 3000px;
+	color: Gray;
+}
+
+.ttrmf26 {
+	position: absolute;
+	left: 610px;
+	width: 250px;
+	font-size: px;
+	top: 700px;
+}
+
+.ttrmf27 {
+	position: absolute;
+	left: 600px;
+	width: 300px;
+	font-size: px;
+	top: 740px;
+}
+
+.ttrmf28 {
+	position: absolute;
+	left: 1000px;
+	width: 480px;
+	font-size: px;
+	top: 180px;
+}
+
+.ttrmf29 {
+	position: absolute;
+	left: 1025px;
+	width: 450px;
+	font-size: px;
+	top: 350px;
+	line-height: 1.5;
+	text-align: center;
+	word-break: keep-all;
+}
+
+.ttrmf30 {
+	width: 320px;
+	position: absolute;
+	left: 2200px;
+	font-size: 50px;
+	bottom: 5px;
+}
+
+.ttrmf31 {
+	position: absolute;
+	left: 2080px;
+	width: 450px;
+	font-size: px;
+	bottom: 15vh;
+	line-height: 1.5;
+	text-align: center;
+	word-break: keep-all;
+}
+
+.ttrmf32 {
+	position: absolute;
+	left: 2095px;
+	width: 400px;
+	font-size: 20px;
+	top: 10vh;
+	line-height: 1.5;
+	text-align: center;
+}
+
+/*국민은행 1981년도 페이지*/
+
+.homtt {
+	position: absolute;
+	width: 350px;
+	top: 230px;
+	left: 500px;
+}
+
+.ttpng2l1 {
+	position: absolute;
+	width: 430px;
+	top: 50px;
+	left: 900px;
+}
+
+.ttpng2l2 {
+	position: absolute;
+	width: 510px;
+	top: 290px;
+	left: 2100px;
+}
+
+.ttpng2l3 {
+	position: absolute;
+	width: 600px;
+	top: 220px;
+	left: 2800px;
+}
+
+.ttpng2l4 {
+	position: absolute;
+	width: 600px;
+	top: 440px;
+	left: 2800px;
+}
+
+.ttpng2l5 {
+	position: absolute;
+	width: 100px;
+	top: 260px;
+	left: 4510px;
+}
+
+.cnfcj12 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	top: 10px;
+	height: 600px;
+	width: 200px;
+	top: 100px;
+	left: 5500px;
+	color: Gray;
+}
+
+.ttrmf11 {
+	position: absolute;
+	left: 560px;
+	width: 350px;
+	font-size: px;
+	top: 170px;
+}
+
+.ttrmf12 {
+	position: absolute;
+	left: 610px;
+	width: 350px;
+	font-size: px;
+	top: 520px;
+}
+
+.ttrmf13 {
+	position: absolute;
+	left: 900px;
+	width: 350px;
+	font-size: px;
+	top: 600px;
+}
+
+.ttrmf14 {
+	position: absolute;
+	left: 900px;
+	width: 350px;
+	font-size: px;
+	top: 635px;
+}
+
+.ttrmf15 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1300px;
+	height: 500px;
+	font-size: px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ttrmf16 {
+	width: 320px;
+	position: absolute;
+	left: 1600px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ttrmf17 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1780px;
+	height: px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ttrmf18 {
+	position: absolute;
+	left: 2260px;
+	width: 350px;
+	font-size: px;
+	top: 200px;
+}
+
+.ttrmf19 {
+	position: absolute;
+	left: 2060px;
+	width: 600px;
+	font-size: px;
+	top: 550px;
+	text-align: center;
+	line-height: 1.5;
+}
+
+.ttrmf20 {
+	width: 320px;
+	position: absolute;
+	left: 2800px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ttrmf21 {
+	position: absolute;
+	left: 2810px;
+	width: 600px;
+	font-size: px;
+	top: 330px;
+}
+
+.ttrmf22 {
+	position: absolute;
+	left: 2810px;
+	width: 600px;
+	font-size: px;
+	top: 570px;
+}
+
+.ttrmf23 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 3500px;
+	height: px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ttrmf24 {
+	width: 320px;
+	position: absolute;
+	left: 4500px;
+	font-size: 50px;
+	bottom: 5px;
+}
+
+.ttrmf25 {
+	position: absolute;
+	left: 4285px;
+	width: 550px;
+	font-size: px;
+	top: 400px;
+	text-align: center;
+	line-height: 1.5;
+}
+
+/*국민은행 1963년도 페이지*/
+
+.cnfcj11 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 600px;
+	width: 200px;
+	top: 100px;
+	left: 2800px;
+	color: Gray;
+}
+
+.ttfh {
+	position: absolute;
+	width: 160px;
+	top: 65px;
+	left: 80px;
+}
+
+.ttpng1l1 {
+	position: absolute;
+	width: 250px;
+	top: 260px;
+	left: 520px;
+}
+
+.ttpng1l2 {
+	position: absolute;
+	width: 240px;
+	top: 260px;
+	left: 1350px;
+}
+
+.ttpng1l3 {
+	position: absolute;
+	width: 550px;
+	top: 140px;
+	left: 2200px;
+}
+
+.ttrmf1 {
+	width: 400px;
+	position: absolute;
+	left: 455px;
+	font-size: px;
+	top: 178px;
+	text-align: center;
+}
+
+.ttrmf2 {
+	position: absolute;
+	left: 476px;
+	width: 350px;
+	font-size: px;
+	top: 520px;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.ttrmf3 {
+	position: absolute;
+	left: 700px;
+	width: 350px;
+	font-size: 25px;
+	line-height: 1.5;
+	writing-mode: vertical-rl;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.ttrmf4 {
+	width: 320px;
+	position: absolute;
+	left: 1300px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ttrmf5 {
+	width: 400px;
+	position: absolute;
+	left: 1280px;
+	font-size: px;
+	top: 178px;
+	text-align: center;
+}
+
+.ttrmf6 {
+	width: 400px;
+	position: absolute;
+	left: 1275px;
+	font-size: px;
+	top: 520px;
+	text-align: center;
+}
+
+.ttrmf7 {
+	width: 320px;
+	position: absolute;
+	left: 1800px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ttrmf8 {
+	position: absolute;
+	left: 1750px;
+	width: 350px;
+	font-size: 25px;
+	line-height: 1.5;
+	writing-mode: vertical-rl;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.ttrmf9 {
+	width: 530px;
+	position: absolute;
+	left: 2215px;
+	font-size: 20px;
+	top: 535px;
+	line-height: 1.5;
+	text-align: center;
+	word-break: keep-all;
+}
+
+.ttrmf10 {
+	width: 500px;
+	position: absolute;
+	left: 2300px;
+	top: 100px;
+}
+
+/*제일은행 홈페이지*/
+
+.ffpng1 {
+	position: absolute;
+	width: 360px;
+	top: 28vh;
+	left: 5vw;
+}
+
+.ffpng2 {
+	position: absolute;
+	width: 250px;
+	top: 33vh;
+	left: 41.7vw;
+}
+
+.ffpng3 {
+	position: absolute;
+	width: 150px;
+	top: 30vh;
+	right: 15vw;
+}
+
+.ff1 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 11vw;
+}
+
+.ff2 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 44.8vw;
+}
+
+.ff3 {
+	position: absolute;
+	width: 140px;
+	top: 63vh;
+	right: 15vw;
+}
+
+/*제일은행 1997년도 페이지*/
+
+.cnfcj6 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 800px;
+	width: 200px;
+	top: 60px;
+	left: 6000px;
+	color: Gray;
+}
+
+.ffpng3l1 {
+	position: absolute;
+	width: 400px;
+	top: 150px;
+	left: 470px;
+}
+
+.ffpng3l7 {
+	position: absolute;
+	width: 600px;
+	top: 150px;
+	left: 1700px;
+}
+
+.ffpng3l2 {
+	position: absolute;
+	width: 600px;
+	top: 220px;
+	left: 3000px;
+}
+
+.ffpng3l3 {
+	position: absolute;
+	width: 500px;
+	top: 350px;
+	left: 3800px;
+}
+
+.ffpng3l4 {
+	position: absolute;
+	width: 500px;
+	top: 220px;
+	left: 3800px;
+}
+
+.ffpng3l5 {
+	position: absolute;
+	width: 450px;
+	top: 100px;
+	left: 5000px;
+}
+
+.ffpng3l6 {
+	position: absolute;
+	width: 450px;
+	top: 350px;
+	left: 5000px;
+}
+
+.ffrmf17 {
+	position: absolute;
+	left: 880px;
+	width: 350px;
+	font-size: 25px;
+	top: 130px;
+	line-height: 2;
+	word-break: keep-all;
+}
+
+.ffrmf18 {
+	width: 320px;
+	position: absolute;
+	left: 1650px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf19 {
+	width: 280px;
+	position: absolute;
+	left: 550px;
+	font-size: px;
+	top: 650px;
+	text-align: center;
+}
+
+.ffrmf20 {
+	width: 600px;
+	position: absolute;
+	left: 1700px;
+	font-size: px;
+	top: 638px;
+	text-align: center;
+}
+
+.ffrmf21 {
+	position: absolute;
+	left: 2310px;
+	width: 325px;
+	font-size: 25px;
+	top: 145px;
+	line-height: 2.3;
+	word-break: keep-all;
+}
+
+.ffrmf22 {
+	width: 320px;
+	position: absolute;
+	left: 3000px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf23 {
+	position: absolute;
+	left: 3050px;
+	width: 550px;
+	font-size: 25px;
+	top: 400px;
+	line-height: 1.5;
+	text-align: right;
+	word-break: keep-all;
+}
+
+.ffrmf24 {
+	width: 600px;
+	position: absolute;
+	left: 2990px;
+	font-size: px;
+	top: 150px;
+	text-align: center;
+}
+
+.ffrmf25 {
+	width: 320px;
+	position: absolute;
+	left: 3800px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf26 {
+	position: absolute;
+	left: 4310px;
+	width: 550px;
+	font-size: px;
+	top: 290px;
+}
+
+.ffrmf27 {
+	position: absolute;
+	left: 4310px;
+	width: 550px;
+	font-size: px;
+	top: 430px;
+}
+
+.ffrmf28 {
+	position: absolute;
+	left: 3900px;
+	width: 550px;
+	font-size: 25px;
+	top: 530px;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.ffrmf29 {
+	width: 320px;
+	position: absolute;
+	left: 5360px;
+	font-size: 50px;
+	top: 650px;
+}
+
+.ffrmf30 {
+	position: absolute;
+	left: 5460px;
+	width: 550px;
+	font-size: 25px;
+	top: 320px;
+	line-height: 2;
+	word-break: keep-all;
+}
+
+.ffrmf31 {
+	position: absolute;
+	left: 5460px;
+	width: 550px;
+	font-size: px;
+	top: 230px;
+}
+
+/*제일은행 1984년도 페이지*/
+
+.ffpng2l1 {
+	position: absolute;
+	width: 600px;
+	top: 250px;
+	left: 470px;
+}
+
+.ffpng2l2 {
+	position: absolute;
+	width: 400px;
+	top: 230px;
+	left: 1660px;
+}
+
+.ffpng2l3 {
+	position: absolute;
+	width: 650px;
+	top: 400px;
+	left: 1530px;
+}
+
+.ffrmf9 {
+	width: 450px;
+	position: absolute;
+	left: 555px;
+	font-size: px;
+	top: 140px;
+	text-align: center;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ffrmf10 {
+	width: 220px;
+	position: absolute;
+	left: 471px;
+	font-size: px;
+	top: 625px;
+	text-align: center;
+	line-height: 1.5;
+}
+
+.ffrmf11 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1150px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ffrmf12 {
+	width: 320px;
+	position: absolute;
+	left: 1530px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf13 {
+	width: 600px;
+	position: absolute;
+	left: 1710px;
+	font-size: px;
+	top: 140px;
+}
+
+.ffrmf14 {
+	position: absolute;
+	left: 2070px;
+	font-size: px;
+	top: 290px;
+	width: 300px;
+}
+
+.ffrmf15 {
+	position: absolute;
+	left: 2180px;
+	font-size: px;
+	top: 540px;
+	width: 300px;
+}
+
+.ffrmf16 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 2300px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+/*제일은행 1929년도 페이지*/
+
+.fffh {
+	position: absolute;
+	width: 150px;
+	top: 80px;
+	left: 89px;
+}
+
+.hff {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 35px;
+	font-size: 100px;
+	display: flex;
+	top: 250px;
+	height: 600px;
+}
+
+.ffpng1l1 {
+	position: absolute;
+	width: 330px;
+	top: 210px;
+	left: 470px;
+}
+
+.ffpng1l2 {
+	position: absolute;
+	width: 800px;
+	top: 300px;
+	left: 1750px;
+}
+
+.cnfcj4 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 600px;
+	top: 100px;
+	left: 2700px;
+	color: Gray;
+}
+
+.ffrmf1 {
+	width: 320px;
+	position: absolute;
+	left: 470px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf2 {
+	width: 320px;
+	position: absolute;
+	left: 475px;
+	font-size: px;
+	top: 120px;
+	text-align: center;
+}
+
+.ffrmf3 {
+	width: 320px;
+	position: absolute;
+	left: 475px;
+	font-size: px;
+	top: 710px;
+}
+
+.ffrmf4 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 850px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ffrmf5 {
+	width: 320px;
+	position: absolute;
+	left: 1150px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.ffrmf6 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1300px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ffrmf7 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1500px;
+	font-size: 25px;
+	top: 50px;
+	line-height: 1.5;
+	word-break: keep-all;
+}
+
+.ffrmf8 {
+	width: 600px;
+	position: absolute;
+	left: 1990px;
+	font-size: px;
+	top: 220px;
+}
+
+/*조흥은행 1998년도 페이지*/
+
+.cnfcj3 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 600px;
+	top: 100px;
+	left: 7000px;
+	color: Gray;
+}
+
+.jjrmf24 {
+	position: absolute;
+	left: 470px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf25 {
+	width: 600px;
+	position: absolute;
+	left: 680px;
+	font-size: px;
+	top: 230px;
+}
+
+.jjrmf26 {
+	width: 300px;
+	position: absolute;
+	left: 720px;
+	font-size: px;
+	top: 480px;
+}
+
+
+.jjrmf27 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1250px;
+	font-size: 28px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf28 {
+	position: absolute;
+	left: 1800px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf29 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 1970px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf30 {
+	width: 600px;
+	position: absolute;
+	left: 2400px;
+	font-size: px;
+	top: 80px;
+}
+
+.jjrmf31 {
+	width: 600px;
+	position: absolute;
+	left: 2930px;
+	font-size: 25px;
+	top: 200px;
+	line-height: 2;
+	word-break: keep-all;
+}
+
+.jjrmf32 {
+	width: 600px;
+	position: absolute;
+	left: 3800px;
+	font-size: 25px;
+	top: 200px;
+	line-height: 2;
+	text-align: right;
+	word-break: keep-all;
+}
+
+.jjrmf33 {
+	position: absolute;
+	left: 3800px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf34 {
+	position: absolute;
+	left: 6300px;
+	font-size: 50px;
+	top: 640px;
+}
+
+.jjrmf35 {
+	width: 900px;
+	position: absolute;
+	left: 5925px;
+	font-size: 20px;
+	top: 500px;
+	line-height: 2;
+	text-align: center;
+	word-break: keep-all;
+}
+
+.jjpng3l1 {
+	position: absolute;
+	width: 700px;
+	top: 300px;
+	left: 450px;
+}
+
+.jjpng3l2 {
+	position: absolute;
+	width: 700px;
+	top: 150px;
+	left: 2200px;
+}
+
+.jjpng3l3 {
+	position: absolute;
+	width: 730px;
+	top: 115px;
+	left: 4420px;
+}
+
+.jjpng3l4 {
+	position: absolute;
+	width: 730px;
+	top: 250px;
+	left: 5970px;
+}
+
+/*조흥은행 1985년도 페이지*/
+
+.cnfcj2 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	height: 600px;
+	top: 100px;
+	left: 3200px;
+	color: Gray;
+}
+
+.jjrmf15 {
+	position: absolute;
+	left: 470px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf16 {
+	width: 600px;
+	position: absolute;
+	left: 503px;
+	font-size: px;
+	top: 170px;
+}
+
+.jjrmf17 {
+	width: 600px;
+	position: absolute;
+	left: 1200px;
+	font-size: px;
+	top: 42px;
+}
+
+.jjrmf18 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left:2000px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf19 {
+	width: 300px;
+	position: absolute;
+	left: 2430px;
+	font-size: px;
+	top: 180px;
+}
+
+.jjrmf20 {
+	width: 400px;
+	position: absolute;
+	left: 2340px;
+	font-size: px;
+	top: 212px;
+}
+
+.jjrmf21 {
+	width: 400px;
+	position: absolute;
+	left: 2355px;
+	font-size: px;
+	top: 500px;
+}
+
+.jjrmf22 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 2730px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf23 {
+	position: absolute;
+	left: 2440px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjpng2l1 {
+	position: absolute;
+	width: 450px;
+	top: 250px;
+	left: 500px;
+}
+
+.jjpng2l2 {
+	position: absolute;
+	width: 580px;
+	top: 100px;
+	left: 1050px;
+}
+
+.jjpng2l3 {
+	position: absolute;
+	width: 300px;
+	top: 280px;
+	left: 2350px;
+}
+
+/*조흥은행 첫번째 페이지*/
+
+.jjrmf1 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 300px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf2 {
+	width: 300px;
+	position: absolute;
+	left: 700px;
+	font-size: 19px;
+	top: 230px;
+}
+
+.jjrmf3 {
+	width: 300px;
+	position: absolute;
+	left: 830px;
+	font-size: px;
+	top: 580px;
+}
+
+.jjrmf4 {
+	position: absolute;
+	left: 700px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf5 {
+	width: 300px;
+	position: absolute;
+	left: 1800px;
+	font-size: px;
+	top: 70px;
+}
+
+.jjrmf6 {
+	width: 700px;
+	position: absolute;
+	left: 1600px;
+	font-size: px;
+	top: 110px;
+}
+
+.jjrmf7 {
+	width: 300px;
+	white-space: nowrap;
+	position: absolute;
+	left: 1770px;
+	font-size: px;
+	top: 150px;
+}
+
+.jjrmf8 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 2320px;
+	font-size: 24px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf9 {
+	position: absolute;
+	left: 3000px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf10 {
+	width: 300px;
+	position: absolute;
+	left: 3400px;
+	font-size: px;
+	top: 680px;
+}
+
+.jjrmf11 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 3860px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.jjrmf12 {
+	position: absolute;
+	left: 4400px;
+	font-size: 50px;
+	top: 5px;
+}
+
+.jjrmf13 {
+	width: 700px;
+	position: absolute;
+	left: 4560px;
+	font-size: px;
+	top: 150px;
+}
+
+.jjrmf14 {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 5100px;
+	font-size: 25px;
+	line-height: 1.5;
+	word-break: keep-all;
+	top: 50px;
+}
+
+.wh {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.gmd {
+	writing-mode: vertical-rl;
+	position: absolute;
+	right: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+/*조흥은행 페이지*/
+
+.kk1 {
+	position: absolute;
+	width: 410px;
+	top: 31vh;
+	left: 6vw;
+}
+
+.kk2 {
+	position: absolute;
+	width: 250px;
+	top: 35vh;
+	left: 41.4vw;
+}
+
+.kk3 {
+	position: absolute;
+	width: 350px;
+	top: 43vh;
+	right: 10vw;
+}
+
+.jj1 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 200px;
+}
+
+.jj2 {
+	position: absolute;
+	width: 150px;
+	top: 63vh;
+	left: 44vw;
+}
+
+.jj3 {
+	position: absolute;
+	width: 200px;
+	top: 63vh;
+	right: 13vw;
+}
+
+/*홈페이지*/
+
+.hjj {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 35px;
+	font-size: 100px;
+	display: flex;
+	top: 250px;
+	height: 600px;
+}
+
+.qq1 {
+	position: absolute;
+	width: 150px;
+	top: 100px;
+	left: 89px;
+}
+
+.jjpng1 {
+	position: absolute;
+	width: 450px;
+	top: 200px;
+	left: 700px;
+}
+
+.jjpng2 {
+	position: absolute;
+	width: 800px;
+	top: 210px;
+	left: 1500px;
+}
+
+.jjpng3 {
+	position: absolute;
+	width: 900px;
+	top: 130px;
+	left: 3000px;
+}
+
+/*비씨로고*/
+.jjpng4 {
+	position: absolute;
+	width: 200px;
+	top: 250px;
+	left: 4600px;
+}
+
+.jjpng5 {
+	position: absolute;
+	width: 550px;
+	top: 500px;
+	left: 4400px;
+}
+
+/*출처*/
+.cnfcj {
+	writing-mode: vertical-rl;
+	position: absolute;
+	font-size: 20px;
+	top: 300;
+	height: 600px;
+	top: 100px;
+	left: 5500px;
+	color: Gray;
+}
+
+.wp {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.dlf {
+	writing-mode: vertical-rl;
+	position: absolute;
+	right: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.rnr {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.als {
+	writing-mode: vertical-rl;
+	position: absolute;
+	right: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.rud {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.ska {
+	writing-mode: vertical-rl;
+	position: absolute;
+	right: 40%;
+	font-size: 40px;
+	display: flex;
+	gap: 20px;
+	transform: translateX(-50%);
+	top: 50px;
+}
+
+.hom1 {
+	position: absolute;
+	width: 300px;
+	top: 33vh;
+	left: 5vw;
+}
+
+.hom2 {
+	position: absolute;
+	width: 300px;
+	top: 33vh;
+	left: 29vw;
+}
+
+.hom3 {
+	position: absolute;
+	width: 340px;
+	top: 34vh;
+	right: 27vw;
+}
+
+.hom4 {
+	position: absolute;
+	width: 300px;
+	top: 33vh;
+	right: 5vw;
+}
+
+@media screen and (max-width: 1200px) {
+
+	.dms {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 3vw;
+	font-size: 40px;
+	display: flex;
+	top: 5.5vh;
+	
+	}
+
+	.fhrh {
+		writing-mode: vertical-rl;
+		position: absolute;
+		left: 45.5vw;
+		font-size: 40px;
+		display: flex;
+		top: 5.5vh;
+		
+		}
+
+	.qus {
+		writing-mode: vertical-rl;
+		position: absolute;
+		left: 90vw;
+		font-size: 40px;
+		display: flex;
+		top: 5.5vh;
+		
+		}
+
+	.hom1 {
+		position: absolute;
+		width: 20vw;
+		top: 30vh;
+		left: 25vw;
+	}
+
+	.hom2 {
+	position: absolute;
+	width: 20vw;
+	top: 30vh;
+	left: 54vw;
+	
+	}
+
+	.hom3 {
+	position: absolute;
+	width: 20vw;
+	top: 62.6vh;
+	left: 25vw;
+	
+	}
+
+	.hom4 {
+	position: absolute;
+	width: 20vw;
+	top: 60vh;
+	left: 54vw;
+	
+	}
+
+	/*조흥은행*/
+
+	.kk1 {
+	position: absolute;
+	width: 30vw;
+	top: 28vh;
+	left: 5vw;
+	
+	}
+
+	.kk2 {
+	position: absolute;
+	width: 20vw;
+	top: 28vh;
+	left: 40vw;
+	
+	}
+
+	.kk3 {
+	position: absolute;
+	width: 20vw;
+	top: 40vh;
+	left: 70vw;
+	
+	}
+
+	.jj1 {
+		position: absolute;
+		width: 40vw;
+		top: 60vh;
+		left: 11vw;
+	}
+
+	.jj2 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 43vw;
+	
+	}
+
+	.jj3 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 73vw;
+	
+	}
+
+	.wp {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 15vw;
+	
+	}
+
+	.dlf {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 45vw;
+	
+	}
+
+	.ff1 {
+	position: absolute;
+	width: 30vw;
+	top: 28vh;
+	left: 5vw;
+	
+	}
+
+	.ff2 {
+	position: absolute;
+	width: 20vw;
+	top: 28vh;
+	left: 40vw;
+	
+	}
+
+	.ff3 {
+	position: absolute;
+	width: 20vw;
+	top: 40vh;
+	left: 70vw;
+	
+	}
+
+	.ff1 {
+		position: absolute;
+		width: 40vw;
+		top: 60vh;
+		left: 11vw;
+	}
+
+	.ff2 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 43vw;
+	
+	}
+
+	.ff3 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 73vw;
+	
+	}
+
+	.tt1 {
+	position: absolute;
+	width: 30vw;
+	top: 28vh;
+	left: 5vw;
+	
+	}
+
+	.tt2 {
+	position: absolute;
+	width: 20vw;
+	top: 28vh;
+	left: 40vw;
+	
+	}
+
+	.tt3 {
+	position: absolute;
+	width: 20vw;
+	top: 40vh;
+	left: 70vw;
+	
+	}
+
+	.tt1 {
+		position: absolute;
+		width: 40vw;
+		top: 60vh;
+		left: 11vw;
+	}
+
+	.tt2 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 43vw;
+	
+	}
+
+	.tt3 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 73vw;
+	
+	}
+
+	.nn1 {
+	position: absolute;
+	width: 30vw;
+	top: 28vh;
+	left: 5vw;
+	
+	}
+
+	.nn2 {
+	position: absolute;
+	width: 20vw;
+	top: 28vh;
+	left: 40vw;
+	
+	}
+
+	.nn3 {
+	position: absolute;
+	width: 20vw;
+	top: 40vh;
+	left: 70vw;
+	
+	}
+
+	.nn1 {
+		position: absolute;
+		width: 40vw;
+		top: 60vh;
+		left: 11vw;
+	}
+
+	.nn2 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 43vw;
+	
+	}
+
+	.nn3 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 73vw;
+	
+	}
+}
+
+@media screen and (max-width: 900px) {
+
+	/*조흥은행*/
+
+	.kk1 {
+	position: absolute;
+	width: 40vw;
+	top: 28vh;
+	left: 30vw;
+	
+	}
+
+	.kk2 {
+	position: absolute;
+	width: 30vw;
+	top: 53vh;
+	left: 33vw;
+	
+	}
+
+	.kk3 {
+	position: absolute;
+	width: 40vw;
+	top: 82vh;
+	left: 29vw;
+	
+	}
+
+	.jj1 {
+		position: absolute;
+		width: 40vw;
+		top: 42vh;
+		left: 35vw;
+	}
+
+	.jj2 {
+	position: absolute;
+	width: 40vw;
+	top: 70vh;
+	left: 35vw;
+	
+	}
+
+	.jj3 {
+	position: absolute;
+	width: 40vw;
+	top: 86vh;
+	left: 35vw;
+	
+	}
+
+	.wp {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 15vw;
+	
+	}
+
+.dlf {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 45vw;
+	
+	}
+
+	/*제일은행*/
+
+	.ffpng1 {
+		position: absolute;
+		width: 35vw;
+		top: 23vh;
+		left: 33vw;
+	}
+
+	.ffpng2 {
+	position: absolute;
+	width: 25vw;
+	top: 50vh;
+	left: 38vw;
+	
+	}
+
+	.ffpng3 {
+	position: absolute;
+	width: 15vw;
+	top: 75vh;
+	left: 42.5vw;
+	
+	}
+
+	.ff1 {
+		position: absolute;
+		width: 40vw;
+		top: 39vh;
+		left: 38vw;
+	}
+
+	.ff2 {
+	position: absolute;
+	width: 40vw;
+	top: 64vh;
+	left: 37vw;
+	
+	}
+
+	.ff3 {
+	position: absolute;
+	width: 40vw;
+	top: 90vh;
+	left: 38vw;
+	
+	}
+
+	.wh {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 15vw;
+	
+	}
+
+	.gmd {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 45vw;
+	
+	}
+
+	/*국민은행*/
+
+	.ttpng1 {
+		position: absolute;
+		width: 80vw;
+		top: 27vh;
+		left: 33vw;
+	}
+
+	.ttpng2 {
+	position: absolute;
+	width: 43vw;
+	top: 53vh;
+	left: 31vw;
+	
+	}
+
+	.ttpng3 {
+	position: absolute;
+	width: 23vw;
+	top: 80vh;
+	left: 40vw;
+	
+	}
+
+	.tt1 {
+		position: absolute;
+		width: 40vw;
+		top: 39vh;
+		left: 38vw;
+	}
+
+	.tt2 {
+	position: absolute;
+	width: 40vw;
+	top: 64vh;
+	left: 37vw;
+	
+	}
+
+	.tt3 {
+	position: absolute;
+	width: 40vw;
+	top: 90vh;
+	left: 38vw;
+	
+	}
+
+	.rnr {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 15vw;
+	
+	}
+
+	.als {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 45vw;
+	
+	}
+
+	/*경남은행*/
+
+	.nnpng1 {
+		position: absolute;
+		width: 27vw;
+		top: 24vh;
+		left: 38vw;
+	}
+
+	.nnpng2 {
+	position: absolute;
+	width: 27vw;
+	top: 55vh;
+	left: 38vw;
+	
+	}
+
+	.nnpng3 {
+	position: absolute;
+	width: 31vw;
+	top: 85vh;
+	left: 36.5vw;
+	
+	}
+
+	.nn1 {
+		position: absolute;
+		width: 40vw;
+		top: 39vh;
+		left: 38vw;
+	}
+
+	.nn2 {
+	position: absolute;
+	width: 40vw;
+	top: 70vh;
+	left: 38vw;
+	
+	}
+
+	.nn3 {
+	position: absolute;
+	width: 40vw;
+	top: 90vh;
+	left: 38vw;
+	
+	}
+
+	.rud {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 15vw;
+	
+	}
+
+	.ska {
+	position: absolute;
+	width: 40vw;
+	top: 5.5vh;
+	left: 45vw;
+	
+	}
+
+	/*홈화면*/
+
+	.hom1 {
+		position: absolute;
+		width: 40vw;
+		top: 30vh;
+		left: 5vw;
+	}
+
+	.hom2 {
+	position: absolute;
+	width: 40vw;
+	top: 30vh;
+	left: 54vw;
+	
+	}
+
+	.hom3 {
+	position: absolute;
+	width: 40vw;
+	top: 62.6vh;
+	left: 5vw;
+	
+	}
+
+	.hom4 {
+	position: absolute;
+	width: 40vw;
+	top: 60vh;
+	left: 54vw;
+	
+	}
+
+	.dms {
+	writing-mode: vertical-rl;
+	position: absolute;
+	left: 5vw;
+	font-size: 40px;
+	display: flex;
+	top: 5.5vh;
+	
+	}
+
+	.fhrh {
+		writing-mode: vertical-rl;
+		position: absolute;
+		left: 43vw;
+		font-size: 40px;
+		display: flex;
+		top: 5.5vh;
+		
+		}
+
+	.qus {
+		writing-mode: vertical-rl;
+		position: absolute;
+		left: 90vw;
+		font-size: 40px;
+		display: flex;
+		top: 5.5vh;
+		
+		}
+}
